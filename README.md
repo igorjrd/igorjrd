@@ -7,8 +7,8 @@
 
 <div>
   <a href="https://www.researchgate.net/profile/Igor-Marques-6">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=igorjrd&show_icons=true&theme=github_dark&include_all_commits=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorjrd&layout=compact&theme=github_dark&size_weight=0.5&count_weight=0.5"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=igorjrd&show_icons=true&theme=github_dark&include_all_commits=true"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=igorjrd&layout=compact&theme=github_dark&size_weight=0.5&count_weight=0.5"/>
 </div>
 
 <div style="display: inline_block"><br>
